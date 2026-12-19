@@ -18,12 +18,17 @@
     control.checked = enabled;
     window[disabled] = !enabled;
     if (!enabled) {
-      if (!started) return;
+      // GA can refresh its cookies as a page unloads. Clean up on the next
+      // pageshow too, including cookies scoped to the domain rather than host.
+      const present = document.cookie.split('; ').map(pair => pair.split('=')[0]);
       for (const name of ['_ga', '_ga_' + id.slice(2)]) {
-        document.cookie = name + '=; Max-Age=0; Path=/; Secure; SameSite=Lax';
+        if (!present.includes(name)) continue;
+        const expiry = name + '=; Max-Age=0; Path=/; Secure; SameSite=Lax';
+        document.cookie = expiry;
+        document.cookie = expiry + '; Domain=' + location.hostname;
       }
       // Remove the running third-party script and its listeners on withdrawal.
-      location.reload();
+      if (started) location.reload();
       return;
     }
     if (started) return;

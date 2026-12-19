@@ -1,7 +1,4 @@
 https://multituner.app/
-https://multituner.app/privacy.html
-https://multituner.app/terms.html
-https://multituner.app/app.html
 https://multituner.app/guides.html
 https://multituner.app/drop-d-tuning.html
 https://multituner.app/dadgad-tuning.html
@@ -10,3 +7,6 @@ https://multituner.app/guitar-tunings.html
 https://multituner.app/drop-d-vs-d-standard-vs-drop-c.html
 https://multituner.app/ukulele-high-g-low-g.html
 https://multituner.app/standard-instrument-tunings.html
+https://multituner.app/support.html
+https://multituner.app/privacy.html
+https://multituner.app/terms.html

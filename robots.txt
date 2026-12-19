@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://multituner.app/sitemap.xml
+Sitemap: https://multituner.app/sitemap.txt

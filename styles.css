@@ -94,4 +94,4 @@ li{color:var(--secondary);margin-bottom:12px}ol{padding-left:24px}li::marker{col
 @media(max-width:640px){.home-intro{grid-template-columns:1fr;gap:28px}.home-intro figure{max-width:145px;justify-self:center}.home-intro .intro{font-size:17px}}
 @media print{.home-intro{display:block}.home-intro figure{display:none}}
 
-.analytics{margin-top:14px}.analytics label{cursor:pointer}.analytics input{accent-color:var(--gold);width:18px;height:18px;vertical-align:middle;margin:0 6px 0 0}.analytics span{display:block}
+#analytics-preference{border:0;font:inherit;font-weight:650;cursor:pointer;margin-bottom:12px}#analytics-status:empty{display:none}

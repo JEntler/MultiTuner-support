@@ -94,7 +94,7 @@ html{scrollbar-gutter:stable}
 .wrap{width:min(100% - 64px,1120px);margin-inline:auto}
 header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:28px;border-bottom:1px solid var(--line)}
 .brand{display:inline-flex;align-items:center;gap:12px;color:var(--text);font-weight:650;font-size:17px;text-decoration:none}
-.brand img{width:48px;height:48px;border-radius:11px;box-shadow:0 0 0 1px rgba(240,220,185,.18)}
+.brand img{width:48px;height:auto}
 nav{display:flex;flex-wrap:wrap;font-size:15px}
 header nav{gap:12px 22px}
 nav a,.site-footer a:not(.brand){color:var(--secondary);text-decoration:none}
@@ -129,7 +129,7 @@ main{padding-block:48px 72px}
 @media(max-width:480px){
   .wrap{width:calc(100% - 40px)}
   header nav{font-size:14px;gap:12px;justify-content:space-between;width:100%}
-  .footer-brand .brand img{width:40px;height:40px;border-radius:9px}
+  .footer-brand .brand img{width:40px}
 }
 @media(max-width:374px){
   header nav{justify-content:flex-start;gap:12px 20px}
